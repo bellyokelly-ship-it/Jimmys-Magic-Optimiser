@@ -1,0 +1,19 @@
+{
+  "name": "Jimmy's Magic Optimiser",
+  "version": "3.2.1",
+  "author": "bellyokelly-ship-it",
+  "flags": [
+    "_root"
+  ],
+  "publish": {
+    "tags": [
+      "steamdeck",
+      "optimization",
+      "undervolt",
+      "production",
+      "automation"
+    ],
+    "description": "PRODUCTION READY! Complete automation with zero configuration. Undervolt compatible. All 27 critical issues fixed.",
+    "image": "https://opengraph.githubassets.com/1/bellyokelly-ship-it/Jimmys-Magic-Optimiser"
+  }
+}

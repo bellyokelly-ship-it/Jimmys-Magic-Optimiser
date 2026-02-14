@@ -1,0 +1,65 @@
+{
+  "default": {
+    "docked": {
+      "graphics_preset": "high",
+      "resolution_scale": 100,
+      "vsync": false,
+      "motion_blur": false,
+      "depth_of_field": false,
+      "film_grain": false,
+      "chromatic_aberration": false,
+      "ambient_occlusion": "medium",
+      "shadows": "medium",
+      "textures": "high",
+      "anti_aliasing": "TAA",
+      "frame_generation": true,
+      "reshade": true
+    },
+    "undocked": {
+      "graphics_preset": "medium",
+      "resolution_scale": 80,
+      "vsync": false,
+      "motion_blur": false,
+      "depth_of_field": false,
+      "film_grain": false,
+      "chromatic_aberration": false,
+      "ambient_occlusion": "low",
+      "shadows": "low",
+      "textures": "medium",
+      "anti_aliasing": "FXAA",
+      "frame_generation": false,
+      "reshade": false
+    }
+  },
+  "elden_ring": {
+    "steam_id": "1245620",
+    "docked": {
+      "graphics_preset": "maximum",
+      "shadows": "high",
+      "textures": "maximum",
+      "anti_aliasing": "TAA",
+      "frame_generation": true
+    },
+    "undocked": {
+      "graphics_preset": "medium",
+      "shadows": "medium",
+      "textures": "high",
+      "frame_generation": false
+    }
+  },
+  "cyberpunk2077": {
+    "steam_id": "1091500",
+    "docked": {
+      "graphics_preset": "high",
+      "dlss": "quality",
+      "ray_tracing": false,
+      "frame_generation": true
+    },
+    "undocked": {
+      "graphics_preset": "low",
+      "fsr": "ultra_performance",
+      "ray_tracing": false,
+      "frame_generation": false
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "jimmys-magic-optimiser",
+  "version": "3.2.1",
+  "description": "Complete automation suite for Steam Deck with undervolt compatibility",
+  "author": "bellyokelly-ship-it",
+  "license": "GPL-3.0",
+  "keywords": [
+    "steamdeck",
+    "optimization",
+    "automation",
+    "gaming"
+  ],
+  "scripts": {
+    "build": "echo 'No build needed for Python plugin'",
+    "test": "python -m pytest tests/"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0"
+  }
+}
